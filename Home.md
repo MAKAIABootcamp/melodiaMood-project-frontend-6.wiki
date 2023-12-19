@@ -1,5 +1,4 @@
-
-               ![logo-mood](https://github.com/MAKAIABootcamp/melodiaMood-project-frontend-6/assets/85955516/6250bcce-be41-4b9c-8fd7-6be0dff7fbc0)
+ ![logo-mood](https://github.com/MAKAIABootcamp/melodiaMood-project-frontend-6/assets/85955516/6250bcce-be41-4b9c-8fd7-6be0dff7fbc0)
 
 
 # CAUSA RAÍZ DEL PROBLEMAS Y NECESIDADES IDENTIFICADAS.
