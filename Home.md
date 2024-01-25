@@ -1,5 +1,3 @@
- ![logo-mood](https://github.com/MAKAIABootcamp/melodiaMood-project-frontend-6/assets/85955516/6250bcce-be41-4b9c-8fd7-6be0dff7fbc0)
-
 
 # CAUSA RAÍZ DEL PROBLEMAS Y NECESIDADES IDENTIFICADAS.
 la creación de un aplicativo de música que trabaja la parte emocional.
@@ -121,20 +119,10 @@ Garantiza la privacidad y seguridad de los datos de los usuarios, especialmente 
 </p>
 
 
-###### LISTADO DE LOS FEATURES QUE DEBE TENER EL MVP
-  - Mónica Ricón : 
-    app.jsx,
-    Login
-- Kelly Saldaña: 
-   Home,
-   Search
-- Manuela Moreno:
-   nowplaying,
-   Profile
-- Cristian Loiza:
-   settings,
-   SingUp
-
-
 ######  PROTOTIPO DE ALTA FIDELIDAD.
 [Prototipo](https://www.figma.com/file/FvM2p98YDkRDEYf1ibAxXa/MelodiaMood?type=design&node-id=0-1&mode=design&t=bXkOWL746ssAvGUk-0 "Prototipo")
+
+
+######ENLACE DE APLICATIVO.
+
+[MELODIAMOOD](https://mood-ef190.web.app/)
